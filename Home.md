@@ -3,20 +3,20 @@
 
 ## 목차
 ### Project Overview
-- [프로젝트 개요](123)
-- [서버 구조와 인프라]
-- [ERD]
+- [프로젝트 개요](https://github.com/K-MarkLee/musinsa_server/wiki/프로젝트-개요)
+- [서버 구조와 인프라](https://github.com/K-MarkLee/musinsa_server/wiki/서버-구조와-인프라)
+- [ERD](https://github.com/K-MarkLee/musinsa_server/wiki/ERD)
 
 ### Load Testing
-- [부하 테스트 정의]
+- [부하 테스트 정의](https://github.com/K-MarkLee/musinsa_server/wiki/부하-테스트-정의)
 
 ### Performance Improvements
-- [조회]
-- [상세조회]
-- [검색]
+- [조회](https://github.com/K-MarkLee/musinsa_server/wiki/조회)
+- [상세조회](https://github.com/K-MarkLee/musinsa_server/wiki/상세조회)
+- [검색](https://github.com/K-MarkLee/musinsa_server/wiki/검색)
 
 ### Trouble Shooting
-- [이슈들]
+- [이슈들](https://github.com/K-MarkLee/musinsa_server/wiki/이슈들)
 
 
 
