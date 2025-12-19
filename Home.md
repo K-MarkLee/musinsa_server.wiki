@@ -4,8 +4,6 @@
 ## 목차
 ### Project Overview
 - [프로젝트 개요](https://github.com/K-MarkLee/musinsa_server/wiki/프로젝트-개요)
-- [서버 구조와 인프라](https://github.com/K-MarkLee/musinsa_server/wiki/서버-구조와-인프라)
-- [ERD](https://github.com/K-MarkLee/musinsa_server/wiki/ERD)
 
 ### Load Testing
 - [부하 테스트 정의](https://github.com/K-MarkLee/musinsa_server/wiki/부하-테스트-정의)
