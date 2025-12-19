@@ -5,8 +5,12 @@
 ### Project Overview
 - [프로젝트 개요](https://github.com/K-MarkLee/musinsa_server/wiki/프로젝트-개요)
 
+
+### Test Code
+- [테스트 코드](https://github.com/K-MarkLee/musinsa_server/wiki/테스트-코드)
+
 ### Load Testing
-- [부하 테스트 정의](https://github.com/K-MarkLee/musinsa_server/wiki/부하-테스트-정의)
+- [부하 테스트](https://github.com/K-MarkLee/musinsa_server/wiki/부하-테스트)
 
 ### Performance Improvements
 - [조회](https://github.com/K-MarkLee/musinsa_server/wiki/조회)
@@ -14,7 +18,7 @@
 - [검색](https://github.com/K-MarkLee/musinsa_server/wiki/검색)
 
 ### Trouble Shooting
-- [이슈들](https://github.com/K-MarkLee/musinsa_server/wiki/이슈들)
+- [트러블슈팅](https://github.com/K-MarkLee/musinsa_server/wiki/트러블슈팅)
 
 
 
