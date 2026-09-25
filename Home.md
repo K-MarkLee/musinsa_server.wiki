@@ -22,10 +22,3 @@
 ### Trouble Shooting
 - [트러블슈팅](https://github.com/K-MarkLee/musinsa_server/wiki/트러블슈팅)
 
-
-```mermaid
-flowchart LR
-    A[상품 조회] --> B[목록·필터: MySQL 요약 DTO + keyset]
-    A --> C[상세: MySQL 관계 조회 + Redis 사전]
-    A --> D[검색: ES 옵션 문서 + 상품 collapse]
-```
